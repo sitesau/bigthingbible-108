@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1143,
+  "structure": "umbrella",
+  "slug": "bigthingbible-108",
+  "project": "big-things-australia-faq-0517353915c88d063af9e25c57fc1c12225655",
+  "parent_t1_ref": "bigthingbible-153",
+  "node_role": "feeder",
+  "money_target": "bigthingbible.com.au",
+  "primary_kw": "big things australia faq",
+  "intended_url": "https://aumedia.neocities.org/big-things-australia-faq-0517353915c88d063af9e25c57fc1c12225655/",
+  "tier": "T2",
+  "writeback_nonce": "72920e27c161a94b",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/big-things-australia-red-flags-137237d028486dbd9d3b38750eb95150/",
+      "anchor": "Big Things Australia Red Flags: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
